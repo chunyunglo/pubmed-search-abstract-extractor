@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "pubmed-search-abstract-extractor",
+  "title": "PubMed Scraper: Search Articles & Abstracts",
+  "description": "Search PubMed or look up PMIDs and get clean rows with title, abstract, authors, journal, DOI, MeSH terms and related articles. Uses the official free NCBI E-utilities API.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 256,
+  "outputSchema": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "readme": "../README.md"
+}
