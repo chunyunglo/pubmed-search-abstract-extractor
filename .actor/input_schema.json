@@ -1,0 +1,54 @@
+{
+  "title": "PubMed Search & Abstract Extractor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Search query",
+      "type": "string",
+      "editor": "textarea",
+      "description": "PubMed search term, max 1000 characters. Supports PubMed syntax and field tags, e.g. 'CRISPR sickle cell disease' or 'metformin[Title] AND 2023[dp]'. Use only one of query, pmids or pubmedXml.",
+      "prefill": "CRISPR sickle cell disease"
+    },
+    "pmids": {
+      "title": "PubMed IDs",
+      "type": "array",
+      "editor": "stringList",
+      "description": "List of PMIDs to look up (digits only, e.g. 31452104), max 200. Use only one of query, pmids or pubmedXml."
+    },
+    "pubmedXml": {
+      "title": "PubMed XML (offline parsing)",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Optional. PubMed XML (a PubmedArticleSet, e.g. exported from PubMed) to convert into clean rows without calling NCBI. Max 5,000,000 characters. Use only one of query, pmids or pubmedXml."
+    },
+    "maxResults": {
+      "title": "Max results",
+      "type": "integer",
+      "editor": "number",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 200,
+      "description": "Maximum number of articles to return, 1 to 200."
+    },
+    "sort": {
+      "title": "Sort order",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "relevance",
+        "pub_date"
+      ],
+      "default": "relevance",
+      "description": "Only used with query. relevance = best match first; pub_date = newest first."
+    },
+    "includeRelated": {
+      "title": "Include related articles",
+      "type": "boolean",
+      "editor": "checkbox",
+      "default": false,
+      "description": "If true, adds up to 5 related PMIDs (PubMed 'similar articles') per article. Ignored with pubmedXml."
+    }
+  },
+  "required": []
+}
