@@ -1,0 +1,218 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "description": "status",
+        "example": "ok"
+      },
+      "pmid": {
+        "description": "pmid",
+        "example": "12345"
+      },
+      "title": {
+        "description": "title",
+        "example": "Aspirin and heart health."
+      },
+      "abstract": {
+        "description": "abstract",
+        "example": "BACKGROUND: Aspirin is common. RESULTS: It helped."
+      },
+      "authors": {
+        "description": "authors",
+        "example": [
+          "Jane Smith",
+          "Test Consortium"
+        ]
+      },
+      "authorsText": {
+        "description": "authorsText",
+        "example": "Jane Smith; Test Consortium"
+      },
+      "journal": {
+        "description": "journal",
+        "example": "Journal of Tests"
+      },
+      "journalAbbrev": {
+        "description": "journalAbbrev",
+        "example": "J Test"
+      },
+      "year": {
+        "description": "year",
+        "example": "2021"
+      },
+      "pubDate": {
+        "description": "pubDate",
+        "example": "2021 Mar"
+      },
+      "volume": {
+        "description": "volume",
+        "example": "10"
+      },
+      "issue": {
+        "description": "issue",
+        "example": "2"
+      },
+      "pages": {
+        "description": "pages",
+        "example": "100-110"
+      },
+      "doi": {
+        "description": "doi",
+        "example": "10.1000/test.1"
+      },
+      "pmcid": {
+        "description": "pmcid",
+        "example": "PMC999"
+      },
+      "language": {
+        "description": "language",
+        "example": "eng"
+      },
+      "publicationTypes": {
+        "description": "publicationTypes",
+        "example": [
+          "Journal Article"
+        ]
+      },
+      "meshTerms": {
+        "description": "meshTerms",
+        "example": [
+          "Aspirin"
+        ]
+      },
+      "keywords": {
+        "description": "keywords",
+        "example": [
+          "cardiology"
+        ]
+      },
+      "url": {
+        "description": "url",
+        "example": "https://pubmed.ncbi.nlm.nih.gov/12345/"
+      },
+      "relatedPmids": {
+        "description": "relatedPmids",
+        "example": []
+      },
+      "query": {
+        "description": "query",
+        "example": null
+      },
+      "totalMatches": {
+        "description": "totalMatches",
+        "example": null
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "pmid",
+          "title",
+          "abstract",
+          "authors",
+          "authorsText",
+          "journal",
+          "journalAbbrev",
+          "year",
+          "pubDate",
+          "volume",
+          "issue",
+          "pages",
+          "doi",
+          "pmcid",
+          "language",
+          "publicationTypes",
+          "meshTerms",
+          "keywords",
+          "url",
+          "relatedPmids",
+          "query",
+          "totalMatches"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "pmid": {
+            "label": "pmid"
+          },
+          "title": {
+            "label": "title"
+          },
+          "abstract": {
+            "label": "abstract"
+          },
+          "authors": {
+            "label": "authors"
+          },
+          "authorsText": {
+            "label": "authorsText"
+          },
+          "journal": {
+            "label": "journal"
+          },
+          "journalAbbrev": {
+            "label": "journalAbbrev"
+          },
+          "year": {
+            "label": "year"
+          },
+          "pubDate": {
+            "label": "pubDate"
+          },
+          "volume": {
+            "label": "volume"
+          },
+          "issue": {
+            "label": "issue"
+          },
+          "pages": {
+            "label": "pages"
+          },
+          "doi": {
+            "label": "doi"
+          },
+          "pmcid": {
+            "label": "pmcid"
+          },
+          "language": {
+            "label": "language"
+          },
+          "publicationTypes": {
+            "label": "publicationTypes"
+          },
+          "meshTerms": {
+            "label": "meshTerms"
+          },
+          "keywords": {
+            "label": "keywords"
+          },
+          "url": {
+            "label": "url"
+          },
+          "relatedPmids": {
+            "label": "relatedPmids"
+          },
+          "query": {
+            "label": "query"
+          },
+          "totalMatches": {
+            "label": "totalMatches"
+          }
+        }
+      }
+    }
+  }
+}

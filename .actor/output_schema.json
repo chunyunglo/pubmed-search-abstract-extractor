@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of PubMed Search & Abstract Extractor",
+  "description": "Search PubMed or look up PMIDs and get clean rows with title, abstract, authors, journal, DOI, MeSH terms and related articles. Uses the official free NCBI E-utilities API.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
